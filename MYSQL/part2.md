@@ -198,7 +198,7 @@ Syntax: Delete from table\_name where condition;
 
 &#x09;Eg: Delete from employees where name='Ram';
 
-==============================================================================
+============================================================================
 
 
 
@@ -209,7 +209,7 @@ Syntax: Delete from table\_name where condition;
 |-> It is a slow process due to full removal|-> It is slower process(row-by-row)|-> It is faster process (bulk deletion)|
 |-> Data roll back is not possible|-> Data roll back is possible|-> Data roll back is not possible|
 
-===============================================================================
+===========================================================================
 
 \------------------------------------------------------------------------------------------------------------------------------------
 
