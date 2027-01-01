@@ -215,3 +215,80 @@ Syntax: Delete from table\_name where condition;
 
 \------------------------------------------------------------------------------------------------------------------------------------
 
+==>DCL commands are used to control access to data in database\_main to grant or revoke priviliges to users
+
+
+
+&#x09;GRANT  --> gives specific privilege to an user on role
+
+&#x09;REVOKE --> removes previous granted privilege
+
+
+
+Privileges are : SELECT,ALTER,INSERT,UPDATE,DELETE,CREATE,DROP
+
+=> First step is user creation ---
+
+Syntax: Create user 'username' identified by 'password'
+
+&#x09;Eg: Create user 'Ram' identified by 'Ram123'
+
+
+
+=> Grant/Revoke:
+
+* GRANT:
+
+Syntax: Grant privilege on table\_name to 'username'
+
+&#x09;Eg: Grant create on employees to 'Ram'
+
+&#x09;	Grant alter on employees to 'Ram'
+
+&#x09;	Grant delete on employees to 'Ram'
+
+* REVOKE:
+
+Syntax: Revoke privilege on table\_name from 'username'
+
+&#x09;Eg: Revoke create on employees from 'Ram'
+
+&#x09;	Revoke alter on employees from 'Ram'
+
+&#x09;	Revoke delete on employees from 'Ram'
+
+\----------------------------------------------------------------------------------------------------------------------------------
+
+==>Constraints:
+
+
+
+Constraints are rules applied to a table columns in MYSQL to ensure that only valid and accurate data is stored in the database.
+
+
+
+{Constraints=Rules that control the data entered into a table.}
+
+
+
+==>Why do we use constraints?
+
+* To maintain data integrity
+* To prevent invalid data entry
+* To avoid duplicate records
+* To ensures relationships between tables.
+
+
+
+They are different type of constraints such as
+
+1. not null: it doesn't allow null values but allows duplicates values
+2. unique: it doesn't allow duplicate values but allows duplicate null values
+3. primary key: not null+unique. It doesn't allow null values and duplicate values
+4. composite key: using more than one primary key is called composite key
+5. foreign key: A foreign key creates a relationship between two tables.It ensures that a value in the child table must already exist in the parent table.
+6. check: The check constraint ensures that values satisfy a specified condition before insertion or update.
+7. default: the default constraint automatically assigns a predefined value if no value is provided during insertion.
+
+&#x20;{REFER part2.sql at workbench}
+
