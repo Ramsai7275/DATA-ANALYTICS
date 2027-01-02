@@ -6,7 +6,7 @@
 #Identity Operators -->is,is not
 #Membership Operators -->in,not in
 #Bitwise Operators
-
+'''
 a=price=44
 b=quantity=2
 c=price=45
@@ -40,9 +40,9 @@ e=ai_interview=65
 f=placement_eligibility= True
 print(c >=75)
 '''
-'''
 #Assignment Operators --> These operators help us to assign, update the values
 # =,+=,-=,*=,/=,%=,//=,**=
+'''
 x,y =9,25
 x+=y        #x=x+y
 print(x)
@@ -61,10 +61,10 @@ print(ord('B')) #ASCII values for capital letters -->65-90
 print(ord('b')) #ASCII values for small letters -->97-122
 print(ord('0')) #symbols,digits only consider 0 to 9 -->48-57
 '''
-'''
 #Logical Operators --> They rely on multiple conditions --> and, or, not
 #and --> needs all conditions to be satisfied
 #or --> any one condition to be satisfied.
+'''
 name = 'codegnan'
 place = 'vizag'  #here v is greater than c as per alphabetical order
 print(25>12 and name>place)
@@ -76,9 +76,9 @@ c=project_score=85
 print(a >= 75 and b >= 70 or c >=75) #(here False U True becomes True)
 print(not(attendance >= 75))
 '''
-'''
 #Membership Operators -> check for the existance in a collection
 #in,not in
+'''
 student = 'Ram'
 batch =['pavan','Ram','haritha','Ajay','Srinu']
 print(student in batch)
@@ -87,22 +87,32 @@ print(24 in [1,2,24])
 print('name' in {'name':'codegnan'}) #dictionary only indexed with keys
 #print(24 in range(1,25))
 '''
+#Identity Operators -> These operators will help us to verify the identity of an object
+#--> it refers memory location
+#is , is not -->id()
 '''
-#Input formatting --> accept input from user --> input()
-a=name = input("Enter a value:")
-print(a)
-print(type(a))
-#input() function can accept any type but the result is always --> str
+a=25
+b=25
+print(id(a),id(b))
+print (a is b)
+print(id(23.4))
+print(12.5 is 14.2)
 
-#Integer input
-b=score = int(input("Enter the score:"))
-print(b)
-print(type(b))
+a=[1,3,4]
+b=a
+#print(b)
+#print(id(a))
+#print(id(b))
+#print(a is b)
+c=[1,3,4]
+print(a==c)
+print(id(a))
+print(id(c))
+print(a is c)
+print(a is not c)
 '''
-'''
-#Float input
-name = input()
-score = int(input("Enter the score:"))
-price = float(input("Enter the price:"))
-print(price)
-'''
+
+#Bitwise Operators -->Perform bitwise operations ---> &(and),|(or),^(Xor)
+print(5&3)
+print(5|3)
+print(5^3)
